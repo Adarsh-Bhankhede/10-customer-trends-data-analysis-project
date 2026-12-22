@@ -41,6 +41,10 @@ The goal is to transform raw shopping data into meaningful insights that can hel
 - Build an interactive Power BI dashboard.
 - Generate business recommendations from the analysis.
 
+## 🏆 Workflow
+<img width="4872" height="2656" alt="workflow_data_analysis_project" src="https://github.com/user-attachments/assets/9ed62c82-eedb-4401-aadc-47732d14d802" />
+
+
 ## 🔄 Program Flow
 
 1. Import the required Python libraries.
